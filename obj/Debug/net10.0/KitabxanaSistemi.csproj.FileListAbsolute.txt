@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\KitabxanaSistemi\bin\Debug\net10.0\KitabxanaSistemi.exe
+C:\Users\HP\source\repos\KitabxanaSistemi\bin\Debug\net10.0\KitabxanaSistemi.deps.json
+C:\Users\HP\source\repos\KitabxanaSistemi\bin\Debug\net10.0\KitabxanaSistemi.runtimeconfig.json
+C:\Users\HP\source\repos\KitabxanaSistemi\bin\Debug\net10.0\KitabxanaSistemi.dll
+C:\Users\HP\source\repos\KitabxanaSistemi\bin\Debug\net10.0\KitabxanaSistemi.pdb
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.AssemblyInfo.cs
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.dll
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\refint\KitabxanaSistemi.dll
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.pdb
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\KitabxanaSistemi.genruntimeconfig.cache
+C:\Users\HP\source\repos\KitabxanaSistemi\obj\Debug\net10.0\ref\KitabxanaSistemi.dll

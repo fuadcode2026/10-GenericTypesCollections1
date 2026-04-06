@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "KitabxanaSistemi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
